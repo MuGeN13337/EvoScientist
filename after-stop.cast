@@ -1,0 +1,3 @@
+{"version": 2, "width": 94, "height": 6, "title": "after - delayed cancellation in the classic CLI"}
+[2.9851, "o", "\u280b  Thinking..."]
+[2.9881, "o", "Stop requested, but the server has not confirmed it. The run may still be \r\nrunning.\r\n"]
